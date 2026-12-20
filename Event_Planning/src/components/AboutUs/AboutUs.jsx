@@ -1,22 +1,28 @@
-import React from 'react'
-import About from '../../SubComponents/About';
 const AboutUs = () => {
     return (
-        <>
-            <section id="aboutPage" className="page">
-                <div className="container">
-                    <img src="/about.jpg" alt="about" />
-                    <div className="content">
-                        <h3>Your peace of mind, our priority!</h3>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Autem magnam totam alias harum sit facilis.</p>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi iste perferendis ab quod deserunt ipsam pariatur minus sit assumenda, voluptatem commodi reiciendis, est dicta fuga?</p>
-                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Odio sunt consequatur dolorem saepe pariatur nulla molestiae a labore!</p>
-                    </div>
+        <main className="content-page">
+            <header className="page-heading">
+                <span className="eyebrow">A note from us</span>
+                <h1>Good places make room for good living.</h1>
+                <p>We believe a memorable stay begins with a home that feels connected to its place.</p>
+            </header>
+            <div className="about-page-grid">
+                <img src="/design/image_3.webp" alt="Guests enjoying a relaxed afternoon on a Greek island terrace" />
+                <div className="page-copy">
+                    <h2>Quietly exceptional, always personal.</h2>
+                    <p>
+                        We seek out homes with a sense of place: considered architecture,
+                        generous views, and the kind of comfort that lets you settle in.
+                    </p>
+                    <p>
+                        From the first conversation to the day you leave, our team helps
+                        make every detail feel easy. Our collection brings together
+                        characterful villas across Greece and Italy, each chosen for the
+                        experience it makes possible.
+                    </p>
                 </div>
-                <About />
-            </section>
-
-        </>
+            </div>
+        </main>
     )
 }
 

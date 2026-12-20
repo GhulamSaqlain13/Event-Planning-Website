@@ -1,62 +1,28 @@
-import React from 'react'
 import { villas } from '../../villas';
-import { RxDot } from "react-icons/rx";
-import { IoIosPeople } from "react-icons/io";
-import { FaBed } from "react-icons/fa";
-import { BiArea } from "react-icons/bi";
-import { FaBath } from "react-icons/fa6";
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 
 const Villas = () => {
     return (
-        <>
-            <div className="page" id='allVillas'>
-                <h1>ALL VILLAS</h1>
-                <p>{villas.length} Properties</p>
-                <div className="villasContainer">
-                    {villas.map((element) => {
-                        return (
-                            <Link to={`/villa/${element.id}`} className="card" key={element.id}>
-                                <img src={element.image} alt={element.name} />
-                                <div className="location_text">
-                                    <span>{element.location}</span>
-                                    <span>
-                                        <RxDot />
-                                    </span>
-                                    <span>{element.category}</span>
-                                </div>
-                                <div className="title_text">{element.name}</div>
-                                <div className="specifications">
-                                    <div className="spec">
-                                        <IoIosPeople />
-                                        <span>{element.guests}</span>
-                                        Guests
-                                    </div>
-                                    <div className="spec">
-                                        <FaBed />
-                                        <span>{element.bedrooms}</span>
-                                        Bedrooms
-                                    </div>
-                                    <div className="spec">
-                                        <BiArea />
-                                        <span>{element.squareMeter}</span>
-                                        Area
-                                    </div>
-                                    <div className="spec">
-                                        <FaBath />
-                                        <span>{element.bathrooms}</span>
-                                        Bathrooms
-                                    </div>
-                                </div>
-                                <div className="badge">
-                                    From <span>€{element.dailyRent} / Day </span>
-                                </div>
-                            </Link>
-                        );
-                    })}
-                </div>
+        <main className="content-page">
+            <header className="page-heading">
+                <span className="eyebrow">The collection · {villas.length} homes</span>
+                <h1>Find a place to slow down.</h1>
+                <p>Private homes with a true sense of place, chosen for the way they make you feel.</p>
+            </header>
+            <div className="listing-grid">
+                {villas.map((villa) => (
+                    <Link href={`/villa/${villa.id}`} className="property-card" key={villa.id}>
+                        <img src={villa.image} alt={`${villa.name} in ${villa.location}`} loading="lazy" />
+                        <div className="property-card-content">
+                            <span className="eyebrow">{villa.location} · {villa.category}</span>
+                            <h2>{villa.name}</h2>
+                            <p>{villa.guests} guests · {villa.bedrooms} bedrooms · {villa.squareMeter} m²</p>
+                            <div className="property-price">From €{villa.dailyRent} <span>/ night</span></div>
+                        </div>
+                    </Link>
+                ))}
             </div>
-        </>
+        </main>
     )
 }
 

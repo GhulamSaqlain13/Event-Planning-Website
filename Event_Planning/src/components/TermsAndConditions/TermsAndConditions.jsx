@@ -1,107 +1,40 @@
-import React from "react";
-import './TermsAndConditions.css'
 const TermsAndConditions = () => {
     return (
-        <section id="termsandcond">
-            <header>
-                <p>CURRENT AS OF SEP 2023</p>
-                <h1>Terms & Conditions</h1>
+        <main className="content-page">
+            <header className="page-heading">
+                <span className="eyebrow">Current as of December 2026</span>
+                <h1>Terms &amp; Conditions</h1>
+                <p>Please read these terms before using the Luxury Rental website.</p>
             </header>
-            <div className="content">
+            <div className="legal-copy">
                 <p>
-                    Welcome to LUXURY RENTAL. Please read these terms and conditions
-                    carefully before using our services.
+                    By accessing or using this website, you agree to these terms. If you
+                    do not agree, please do not use the website.
                 </p>
+                <h2>Using this website</h2>
                 <p>
-                    By accessing or using the Website, you agree to be bound by these
-                    Terms. If you do not agree with any part of these Terms, you may not
-                    use the Website.
+                    Use the website only for lawful purposes and in compliance with
+                    applicable laws. Information and availability shown here are for
+                    general guidance; a booking is not confirmed until agreed directly
+                    with the property or its representative.
                 </p>
-                <ul>
-                    <li>
-                        <h5> Acceptance of Terms:</h5>
-                        <p>
-                            By using the Website, you acknowledge that you have read,
-                            understood, and agree to be bound by these Terms and any future
-                            modifications. We reserve the right to update, change, or replace
-                            any part of these Terms by posting updates or changes to our
-                            Website. Your continued use of the Website constitutes acceptance
-                            of those changes.
-                        </p>
-                    </li>
-                    <li>
-                        <h5>
-                            Use of the Website
-                        </h5>
-                        <ol>
-                            <li> You must be at least [age] years old to use the Website.</li>
-                            <li>
-                                You agree to use the Website for lawful purposes and in
-                                compliance with all applicable laws and regulations.
-                            </li>
-                            <li>
-                                You are solely responsible for maintaining the security of your
-                                account and password. We cannot and will not be liable for any
-                                loss or damage from your failure to comply with this security
-                                obligation.
-                            </li>
-                        </ol>
-                    </li>
-                    <li>
-                        <h5>
-                            Privacy Policy
-                        </h5>
-                        <p>
-                            Your use of the Website is also governed by our Privacy Policy,
-                            which is incorporated by reference into these Terms.
-                        </p>
-                    </li>
-                    <li>
-                        <h5>Intellectual Property</h5>
-                        <ol>
-                            <li>
-                                The content on the Website, including but not limited to text,
-                                graphics, logos, images, and software, is the property of [Your
-                                Company] and is protected by copyright, trademark, and other
-                                intellectual property laws.
-                            </li>
-                            <li>
-                                You may not modify, publish, transmit, participate in the
-                                transfer or sale of, reproduce, create derivative works of,
-                                distribute, publicly perform, publicly display, or in any way
-                                exploit any of the materials or content on the Website.
-                            </li>
-                        </ol>
-                    </li>
-                    <li>
-                        <h5>Limitation of Liability</h5>
-                        <p>
-                            To the fullest extent permitted by applicable law, [Your Company]
-                            shall not be liable for any indirect, incidental, special,
-                            consequential, or punitive damages, or any loss of profits or
-                            revenues, whether incurred directly or indirectly, or any loss of
-                            data, use, goodwill, or other intangible losses, resulting from
-                            (a) your use or inability to use the Website; (b) any unauthorized
-                            access to or use of our servers and/or any personal information
-                            stored therein; (c) any interruption or cessation of transmission
-                            to or from the Website; (d) any bugs, viruses, trojan horses, or
-                            the like that may be transmitted to or through our Website by any
-                            third party.
-                        </p>
-                    </li>
-                    <li>
-                        <h5>Governing Law</h5>
-                        <p>
-                            These Terms shall be governed by and construed in accordance with
-                            the laws of Jurisdiction. Contact Information If you have any
-                            questions about these Terms, please contact us at{" "}
-                            <span>luxuryvilla@gmail.com</span>.
-                        </p>
-                    </li>
-                </ul>
-                <h3></h3>
+                <h2>Intellectual property</h2>
+                <p>
+                    Website text, design, and imagery are protected by applicable
+                    intellectual-property laws. You may not reproduce or commercially
+                    use this material without permission.
+                </p>
+                <h2>Changes and availability</h2>
+                <p>
+                    We may update website content and these terms from time to time.
+                    Continued use after an update means you accept the revised terms.
+                    The website is provided as available and may occasionally be
+                    interrupted for maintenance or updates.
+                </p>
+                <h2>Contact</h2>
+                <p>Questions about these terms? Contact us at <a href="mailto:zk@gmail.com">zk@gmail.com</a>.</p>
             </div>
-        </section>
+        </main>
     );
 };
 

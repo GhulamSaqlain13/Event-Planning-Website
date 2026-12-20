@@ -1,41 +1,53 @@
-import React from "react";
-import { Link } from "react-router-dom";
-import { useLocation } from "react-router-dom";
+import Link from "next/link";
+import { FiArrowUpRight, FiMail } from "react-icons/fi";
 
-const Footer = () => {
-    const location = useLocation();
-    const isHomePage = location.pathname == "/";
+const pageLinks = [
+    ["Home", "/"],
+    ["Villas", "/villas"],
+    ["Regions", "/regions"],
+    ["About us", "/aboutus"],
+    ["Contact", "/contact"],
+    ["Terms", "/termsandconditions"],
+];
+
+export default function Footer() {
     return (
-        <>
-            <footer className={isHomePage ? 'homePage_footer otherPage_footer' : "otherPage_footer"} >
-                <div className="container">
-                    <h4>LUXURY RENTALS</h4>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum et
-                        minus voluptatibus corporis eligendi quasi iure nihil eum reiciendis
-                        quod.
-                    </p>
-                    <ul>
-                        <li>
-                            <Link to={"/"}>Home</Link>
-                        </li>
-                        <li>
-                            <Link to={"/termsandconditions"}>Terms&Conditions</Link>
-                        </li>
-                        <li>
-                            <Link to={"/contact"}>Contact</Link>
-                        </li>
-                    </ul>
+        <footer className="site-footer">
+            <section aria-labelledby="footer-invitation-title" className="footer-invitation">
+                <div className="footer-invitation-copy">
+                    <span className="eyebrow">YOUR NEXT CHAPTER, SOMEWHERE BEAUTIFUL</span>
+                    <h2 id="footer-invitation-title">A little less ordinary starts here.</h2>
                 </div>
-                <div className="container">
-                    <h4>Connect with us</h4>
-                    <p>+00 000 000 00</p>
-                    <p>zk@gmail.com</p>
-                    <p>© All Rights Reserved By CodeWithZeeshu.</p>
+                <Link className="footer-cta" href="/contact">
+                    Plan your stay <FiArrowUpRight aria-hidden="true" />
+                </Link>
+            </section>
+            <div className="footer-main">
+                <div className="footer-brand">
+                    <Link className="brand-mark footer-mark" href="/">
+                        <span>LR</span>
+                        <span className="brand-name">LUXURY RENTAL</span>
+                    </Link>
+                    <p>Exceptional private homes for a more unhurried kind of travel.</p>
+                    <span className="footer-brand-note">Thoughtfully curated across Greece and Italy</span>
                 </div>
-            </footer>
-        </>
+                <div className="footer-links">
+                    <span className="eyebrow">EXPLORE</span>
+                    {pageLinks.map(([label, href]) => <Link href={href} key={label}>{label}</Link>)}
+                </div>
+                <div className="footer-contact">
+                    <span className="eyebrow">LET’S TALK</span>
+                    <p>Tell us what a perfect stay looks like for you.</p>
+                    <a className="footer-email" href="mailto:zk@gmail.com">
+                        <FiMail aria-hidden="true" /> zk@gmail.com
+                    </a>
+                    <Link className="text-link" href="/contact">Start a conversation <FiArrowUpRight aria-hidden="true" /></Link>
+                </div>
+            </div>
+            <div className="footer-bottom">
+                <span>© {new Date().getFullYear()} Luxury Rental</span>
+                <span>Made for unhurried stays</span>
+            </div>
+        </footer>
     );
-};
-
-export default Footer;
+}
