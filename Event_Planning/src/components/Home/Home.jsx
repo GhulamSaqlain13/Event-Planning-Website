@@ -332,6 +332,9 @@ export default function Home() {
                             <span className="quote-mark" aria-hidden="true">"</span>
                             <p>{review.quote}</p>
                             <div className="review-author">
+                                <span className="review-avatar" aria-hidden="true">
+                                    {review.name.split(" ").map(n => n[0]).join("")}
+                                </span>
                                 <span>
                                     <strong>{review.name}</strong>
                                     <small>{review.stay}</small>

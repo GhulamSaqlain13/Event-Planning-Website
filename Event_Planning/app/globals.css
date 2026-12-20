@@ -991,14 +991,21 @@ h3,
   border-top: 1px solid var(--line);
 }
 
-.review-author::before {
-  content: "";
-  width: 36px;
-  height: 36px;
+.review-avatar {
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
   background: linear-gradient(135deg, var(--accent) 0%, var(--accent-strong) 100%);
-  opacity: 0.2;
   flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Manrope", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent-contrast);
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
 }
 
 .review-author > span {
@@ -1773,9 +1780,10 @@ h3,
     margin: 14px 0 20px;
   }
 
-  .review-author::before {
-    width: 32px;
-    height: 32px;
+  .review-avatar {
+    width: 36px;
+    height: 36px;
+    font-size: 13px;
   }
 
   .footer-main {
@@ -1853,13 +1861,17 @@ h3,
   }
 
   .button-nav {
-    min-height: 38px;
-    padding: 0 12px;
-    font-size: 12px;
+    min-height: 42px;
+    padding: 0 16px;
+    font-size: 13px;
+    gap: 6px;
+    background: var(--accent-strong);
+    font-weight: 600;
   }
 
   .button-nav svg {
-    display: none;
+    width: 14px;
+    height: 14px;
   }
 
   .icon-button {
@@ -2136,9 +2148,10 @@ h3,
     gap: 10px;
   }
 
-  .review-author::before {
-    width: 30px;
-    height: 30px;
+  .review-avatar {
+    width: 34px;
+    height: 34px;
+    font-size: 12px;
   }
 
   .review-author strong {
@@ -2403,9 +2416,10 @@ h3,
     padding-top: 12px;
   }
 
-  .review-author::before {
-    width: 28px;
-    height: 28px;
+  .review-avatar {
+    width: 30px;
+    height: 30px;
+    font-size: 11px;
   }
 
   .inquiry-form {
